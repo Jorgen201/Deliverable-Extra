@@ -2,9 +2,7 @@ from collections.abc import Callable
 import numpy as np
 
 
-def simulate_sensor(
-        x_exact_fn: Callable[[np.ndarray], np.ndarray],
-) -> tuple[np.ndarray, np.ndarray, np.ndarray, float]:
+def simulate_sensor(x_exact_fn: Callable[[np.ndarray], np.ndarray],) -> tuple[np.ndarray, np.ndarray, np.ndarray, float]:
 
     """Simulate 5 seconds of noisy position sensor readings sampled at 200 Hz.
 
